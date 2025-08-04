@@ -1,0 +1,19 @@
+{
+  "name": "sival-giyim-telegram-bot",
+  "version": "1.0.0", 
+  "description": "Sival Giyim Mağazaları Telegram Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "node-cron": "^3.0.3",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": ["telegram", "bot", "sival", "giyim"]
+}
